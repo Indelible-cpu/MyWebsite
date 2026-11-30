@@ -24,7 +24,7 @@ const projects = [
       { src: "/images/Storefront.jpg", alt: "MsikaFlo Storefront" },
     ] as Screenshot[],
     tags: ["React", "Firebase", "Firestore", "Retail"],
-    href: "https://jefinvestment-e1fc1.web.app/store",
+    href: "https://msikaflo.web.app",
     linkLabel: "Visit live storefront",
   },
   {
