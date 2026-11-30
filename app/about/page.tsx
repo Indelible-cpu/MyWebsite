@@ -64,8 +64,8 @@ export default function About() {
             >
               <div className="absolute inset-0 bg-gradient-to-tr from-primary to-secondary/80 flex items-center justify-center p-8 text-center">
                 <div className="text-primary-foreground">
-                  <h3 className="text-3xl font-bold mb-4">Powered by JEF Investment</h3>
-                  <p className="text-primary-foreground/80 text-lg">Empowering the next generation of innovators.</p>
+                  <h3 className="text-3xl font-bold mb-4">Built for Impact, Made Accessible</h3>
+                  <p className="text-primary-foreground/80 text-lg">Delivering affordable, modern digital systems designed to solve real-world challenges in Malawi and beyond.</p>
                 </div>
               </div>
             </m.div>

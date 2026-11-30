@@ -40,4 +40,10 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 
+# firebase
+.firebase/
+firebase-debug.log*
+*firebase-adminsdk*.json
+firebase-key.json
+
 /lib/generated/prisma

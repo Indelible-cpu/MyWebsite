@@ -172,7 +172,7 @@ export function Footer() {
         </div>
 
         <div className="flex flex-col items-center justify-between gap-4 border-t border-white/10 pt-7 text-center text-xs text-primary-foreground/60 md:flex-row md:text-left">
-          <p className="font-mono text-xs text-primary-foreground/70">&copy; {currentYear} Indelible Technologies. Powered by JEF Investment.</p>
+          <p className="font-mono text-xs text-primary-foreground/70">&copy; {currentYear} Indelible Technologies. All rights reserved.</p>
           <div className="flex flex-wrap items-center justify-center gap-4">
             <Link href="/faq" className="hover:text-white transition-colors">FAQs</Link>
             <Link href="/privacy" className="hover:text-white transition-colors">Privacy Policy</Link>
