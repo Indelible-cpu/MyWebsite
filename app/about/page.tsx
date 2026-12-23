@@ -60,7 +60,7 @@ export default function About() {
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.5 }}
-              className="relative rounded-2xl overflow-hidden shadow-2xl aspect-square md:aspect-auto md:h-[500px]"
+              className="relative overflow-hidden shadow-none aspect-square md:aspect-auto md:h-[500px]"
             >
               <div className="absolute inset-0 bg-gradient-to-tr from-primary to-secondary/80 flex items-center justify-center p-8 text-center">
                 <div className="text-primary-foreground">
@@ -96,7 +96,7 @@ export default function About() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.5, delay: i * 0.1 }}
-                className="rounded-2xl border border-border/70 bg-card p-6 shadow-sm transition-all hover:-translate-y-1 hover:border-secondary/40 hover:shadow-lg sm:p-8"
+                className="border-y border-border/70 bg-card p-6 shadow-none transition-colors hover:border-secondary/40 sm:p-8"
               >
                 <div className={`w-12 h-12 rounded-lg flex items-center justify-center mb-4 ${value.bg}`}>
                   <value.icon className={`h-6 w-6 ${value.color}`} />
