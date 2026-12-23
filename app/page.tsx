@@ -14,7 +14,7 @@ const demoRequestUrl = (product: string) => {
     "Please share the available demo options and how I can get started.",
     "",
     "Thank you.",
-  ].join("\\n");
+  ].join("\n");
   return "https://wa.me/" + DEMO_WHATSAPP + "?text=" + encodeURIComponent(message);
 };
 
