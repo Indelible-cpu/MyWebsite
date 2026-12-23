@@ -7,7 +7,7 @@ interface CardProps extends React.HTMLAttributes<HTMLDivElement> {
 export const Card: React.FC<CardProps> = ({ className = '', children, ...props }) => {
   return (
     <div
-      className={`bg-white rounded-lg shadow-md p-6 border border-gray-100 hover:shadow-lg transition-shadow ${className}`}
+      className={`bg-white rounded-none shadow-none p-6 border-y border-gray-100 transition-shadow ${className}`}
       {...props}
     >
       {children}
