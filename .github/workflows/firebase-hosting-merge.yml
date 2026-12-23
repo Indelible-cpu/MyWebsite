@@ -1,6 +1,7 @@
 name: Deploy to Firebase Hosting on push
 
 on:
+  workflow_dispatch:
   push:
     branches:
       - main
