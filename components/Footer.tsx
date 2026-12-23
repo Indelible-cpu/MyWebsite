@@ -64,7 +64,7 @@ export function Footer() {
             </ul>
           </div>
 
-          {/* Contact & Newsletter */}
+          {/* Contact & Enquiries */}
           <div className="flex flex-col gap-4">
             <h4 className="font-display font-semibold text-base text-white">Get In Touch</h4>
             <ul className="flex flex-col gap-3 text-primary-foreground/80 text-sm">
