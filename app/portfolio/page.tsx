@@ -171,9 +171,9 @@ export default function Portfolio() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.45, delay: i * 0.08 }}
-                className="group flex flex-col overflow-hidden rounded-2xl border border-border/70 bg-background shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-secondary/40 hover:shadow-xl hover:shadow-secondary/5"
+                className="group flex flex-col overflow-hidden border-y border-border/70 bg-background shadow-none transition-colors hover:border-secondary/40 md:border-x-0"
               >
-                <div className="flex flex-1 flex-col p-5 sm:p-6">
+                <div className="flex flex-1 flex-col p-5 sm:p-7">
                   <div className="mb-2 text-xs font-bold uppercase tracking-wider text-secondary">
                     {project.category}
                   </div>
