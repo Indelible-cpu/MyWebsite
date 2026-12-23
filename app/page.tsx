@@ -156,12 +156,12 @@ export default function Home() {
           <div className="mx-auto mb-12 max-w-3xl text-center">
             <p className="mb-3 font-mono text-xs font-semibold uppercase tracking-[0.18em] text-secondary">Made and maintained by Indelible Technologies</p>
             <h2 className="font-display text-3xl font-semibold tracking-tight text-foreground sm:text-4xl lg:text-5xl">Real software. Real screens. Built for real work.</h2>
-            <p className="mx-auto mt-4 max-w-2xl text-base leading-relaxed text-muted-foreground sm:text-lg">Explore the platforms through screenshots from the products themselves, then open a live product or request a guided demonstration.</p>
+            <p className="mx-auto mt-4 max-w-2xl text-base leading-relaxed text-muted-foreground sm:text-lg">Explore our software platforms, see the capabilities they offer, and open a live product or request a guided demonstration.</p>
           </div>
 
           <div className="space-y-10">
             <article className="overflow-hidden rounded-3xl border border-border bg-card shadow-sm">
-              <div className="grid lg:grid-cols-[0.9fr_1.1fr]">
+              <div className="grid">
                 <div className="flex flex-col justify-center p-6 sm:p-9 lg:p-10">
                   <p className="mb-2 font-mono text-xs font-semibold uppercase tracking-wider text-secondary">Retail &amp; Commerce</p>
                   <h3 className="font-display text-3xl font-semibold text-foreground">MsikaFlo</h3>
@@ -223,18 +223,12 @@ export default function Home() {
                   </div>
                   <p className="mt-3 text-xs leading-relaxed text-muted-foreground">Your WhatsApp enquiry is prepared for you to review and send. School demonstrations use a safe walkthrough, not real student or staff records.</p>
                 </div>
-                <ScreenshotRail images={[
-                  {src:"/images/secschoolhub-dashboard.webp",alt:"SecSchoolHub headteacher dashboard"},
-                  {src:"/images/secschoolhub-grading.webp",alt:"SecSchoolHub continuous assessment and examination marks"},
-                  {src:"/images/secschoolhub-fees.webp",alt:"SecSchoolHub school fees and bursar ledger"},
-                  {src:"/images/secschoolhub-library.webp",alt:"SecSchoolHub library catalogue and loans"},
-                  {src:"/images/secschoolhub-timebook.webp",alt:"SecSchoolHub staff timebook and GPS attendance configuration"}
-                ]} />
+
               </div>
             </article>
 
             <article className="overflow-hidden rounded-3xl border border-border bg-card shadow-sm">
-              <div className="grid items-center gap-7 p-5 sm:p-7 lg:grid-cols-[0.85fr_1.15fr] lg:gap-10 lg:p-9">
+              <div className="grid p-6 sm:p-9 lg:p-10">
                 <div className="flex flex-col justify-center">
                   <p className="mb-2 font-mono text-xs font-semibold uppercase tracking-wider text-secondary">Digital Marketplace</p>
                   <h3 className="font-display text-3xl font-semibold text-foreground">IndeMarket</h3>
@@ -246,9 +240,7 @@ export default function Home() {
                     <a href="https://indemarket.web.app/" target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center justify-center gap-2 rounded-lg border border-border bg-background px-5 py-3 text-sm font-semibold text-foreground hover:bg-muted">Visit IndeMarket <ArrowRight className="h-4 w-4"/></a>
                   </div>
                 </div>
-                <ScreenshotRail images={[
-                  {src:"/images/indemarket-home.webp",alt:"IndeMarket mobile homepage showing the marketplace banner, popular product categories and mobile navigation"}
-                ]} />
+
               </div>
             </article>
           </div>
