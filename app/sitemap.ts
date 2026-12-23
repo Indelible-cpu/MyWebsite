@@ -2,7 +2,7 @@ import type { MetadataRoute } from "next";
 
 export const dynamic = "force-static";
 
-const siteUrl = "https://indelibletech.vercel.app";
+const siteUrl = "https://indelibletechmw.web.app";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const routes = [

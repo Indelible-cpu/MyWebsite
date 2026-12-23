@@ -9,7 +9,7 @@ export default function robots(): MetadataRoute.Robots {
       allow: "/",
       disallow: ["/admin/", "/api/"],
     },
-    sitemap: "https://indelibletech.vercel.app/sitemap.xml",
-    host: "https://indelibletech.vercel.app",
+    sitemap: "https://indelibletechmw.web.app/sitemap.xml",
+    host: "https://indelibletechmw.web.app",
   };
 }

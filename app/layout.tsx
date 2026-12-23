@@ -36,7 +36,7 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://indelibletech.vercel.app"),
+  metadataBase: new URL("https://indelibletechmw.web.app"),
   title: {
     default: "Indelible Technologies | Software & Web Development in Malawi",
     template: "%s | Indelible Technologies",
@@ -77,7 +77,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: "https://indelibletech.vercel.app",
+    url: "https://indelibletechmw.web.app",
     title: "Indelible Technologies | Software & Web Development in Malawi",
     description:
       "Web development, business software and practical digital products for businesses, schools and organisations in Malawi.",
@@ -105,10 +105,10 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Organization",
-      "@id": "https://indelibletech.vercel.app/#organization",
+      "@id": "https://indelibletechmw.web.app/#organization",
       "name": "Indelible Technologies",
-      "url": "https://indelibletech.vercel.app",
-      "logo": "https://indelibletech.vercel.app/logo.png",
+      "url": "https://indelibletechmw.web.app",
+      "logo": "https://indelibletechmw.web.app/logo.png",
       "description":
         "Youth-led technology company developing affordable, secure, and practical digital solutions for modern institutions — from retail management systems (MsikaFlo) and cooperative finance platforms (Teachers Bank) to education hubs (SecSchoolHub) and marketplaces (IndeMarket).",
       "email": "indelibletechnologiesmw@gmail.com",
@@ -129,18 +129,18 @@ const jsonLd = {
     },
     {
       "@type": "WebSite",
-      "@id": "https://indelibletech.vercel.app/#website",
-      "url": "https://indelibletech.vercel.app",
+      "@id": "https://indelibletechmw.web.app/#website",
+      "url": "https://indelibletechmw.web.app",
       "name": "Indelible Technologies",
       "description":
         "Practical websites, business software and digital products in Malawi.",
       "publisher": {
-        "@id": "https://indelibletech.vercel.app/#organization",
+        "@id": "https://indelibletechmw.web.app/#organization",
       },
     },
     {
       "@type": "FAQPage",
-      "@id": "https://indelibletech.vercel.app/#faq",
+      "@id": "https://indelibletechmw.web.app/#faq",
       "mainEntity": [
         {
           "@type": "Question",
@@ -191,43 +191,43 @@ const jsonLd = {
     },
     {
       "@type": "SoftwareApplication",
-      "@id": "https://indelibletech.vercel.app/#msikaflo",
+      "@id": "https://indelibletechmw.web.app/#msikaflo",
       "name": "MsikaFlo",
       "operatingSystem": "Web, Cloud, Offline-First",
       "applicationCategory": "BusinessApplication",
       "description":
         "Retail management system with inventory tracking, sales recording, AI-assisted product locating, and online storefront integration.",
       "creator": {
-        "@id": "https://indelibletech.vercel.app/#organization",
+        "@id": "https://indelibletechmw.web.app/#organization",
       },
     },
     {
       "@type": "SoftwareApplication",
-      "@id": "https://indelibletech.vercel.app/#teachersbank",
+      "@id": "https://indelibletechmw.web.app/#teachersbank",
       "name": "Teachers Bank",
       "operatingSystem": "Web, Cloud",
       "applicationCategory": "FinanceApplication",
       "description":
         "Cooperative financial management platform for member contributions, loan workflows, savings, and audit reporting.",
       "creator": {
-        "@id": "https://indelibletech.vercel.app/#organization",
+        "@id": "https://indelibletechmw.web.app/#organization",
       },
     },
     {
       "@type": "SoftwareApplication",
-      "@id": "https://indelibletech.vercel.app/#secschoolhub",
+      "@id": "https://indelibletechmw.web.app/#secschoolhub",
       "name": "SecSchoolHub",
       "operatingSystem": "Web, Cloud",
       "applicationCategory": "EducationalApplication",
       "description":
         "Comprehensive secondary school management hub for student records, academic performance tracking, fee management, and institutional administration.",
       "creator": {
-        "@id": "https://indelibletech.vercel.app/#organization",
+        "@id": "https://indelibletechmw.web.app/#organization",
       },
     },
     {
       "@type": "SoftwareApplication",
-      "@id": "https://indelibletech.vercel.app/#indemarket",
+      "@id": "https://indelibletechmw.web.app/#indemarket",
       "name": "IndeMarket",
       "operatingSystem": "Web, Mobile",
       "applicationCategory": "ShoppingApplication",
@@ -235,7 +235,7 @@ const jsonLd = {
       "description":
         "Modern digital marketplace platform connecting local vendors, consumers, and institutions with seamless cataloging and order management.",
       "creator": {
-        "@id": "https://indelibletech.vercel.app/#organization",
+        "@id": "https://indelibletechmw.web.app/#organization",
       },
     },
   ],
