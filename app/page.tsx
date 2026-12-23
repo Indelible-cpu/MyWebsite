@@ -206,9 +206,25 @@ export default function Home() {
               </div>
             </article>
 
-            <article className="flex flex-col gap-5 rounded-3xl border border-border bg-card p-6 shadow-sm sm:flex-row sm:items-center sm:justify-between sm:p-8">
-              <div className="max-w-2xl"><p className="mb-2 font-mono text-xs font-semibold uppercase tracking-wider text-secondary">Digital Marketplace</p><h3 className="font-display text-2xl font-semibold text-foreground">IndeMarket</h3><p className="mt-2 text-muted-foreground">A digital marketplace connecting local merchants, products and customers.</p></div>
-              <a href="https://indemarket.web.app/" target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 shrink-0 items-center justify-center gap-2 rounded-lg border border-border px-5 py-3 text-sm font-semibold text-foreground hover:bg-muted">Visit IndeMarket <ArrowRight className="h-4 w-4"/></a>
+            <article className="overflow-hidden rounded-3xl border border-border bg-card shadow-sm">
+              <div className="grid items-center gap-7 p-5 sm:p-7 lg:grid-cols-[0.85fr_1.15fr] lg:gap-10 lg:p-9">
+                <div className="flex flex-col justify-center">
+                  <p className="mb-2 font-mono text-xs font-semibold uppercase tracking-wider text-secondary">Digital Marketplace</p>
+                  <h3 className="font-display text-3xl font-semibold text-foreground">IndeMarket</h3>
+                  <p className="mt-3 leading-relaxed text-muted-foreground">A digital marketplace connecting local merchants, products and customers. Discover products, shop in Malawi Kwacha and grow your business through a multi-vendor marketplace.</p>
+                  <ul className="mt-5 grid gap-2 text-sm text-foreground/85">
+                    {["Multi-vendor shopping experience","Product categories and discovery","Malawi Kwacha pricing","Dedicated seller onboarding"].map(x=><li key={x} className="flex gap-2"><CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-emerald-600"/>{x}</li>)}
+                  </ul>
+                  <div className="mt-7">
+                    <a href="https://indemarket.web.app/" target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center justify-center gap-2 rounded-lg border border-border bg-background px-5 py-3 text-sm font-semibold text-foreground hover:bg-muted">Visit IndeMarket <ArrowRight className="h-4 w-4"/></a>
+                  </div>
+                </div>
+                <div className="flex justify-center rounded-2xl bg-muted/30 p-3 sm:p-5">
+                  <div className="relative aspect-[300/520] w-full max-w-[300px] overflow-hidden rounded-[1.4rem] border border-border bg-background shadow-xl">
+                    <Image src="/images/indemarket-home.webp" alt="IndeMarket mobile homepage showing the marketplace banner, popular product categories and mobile navigation" fill sizes="(max-width: 1024px) 80vw, 300px" className="object-contain object-center"/>
+                  </div>
+                </div>
+              </div>
             </article>
           </div>
         </div>
