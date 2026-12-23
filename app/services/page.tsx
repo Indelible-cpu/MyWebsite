@@ -65,7 +65,7 @@ export default function Services() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.45, delay: i * 0.08 }}
-                className="glass group rounded-2xl border border-border p-7 transition-all hover:border-secondary/50 hover:shadow-lg sm:p-8"
+                className="glass group border-y border-border p-6 transition-colors hover:border-secondary/50 sm:p-8"
               >
                 <div className={`mb-6 h-14 w-14 rounded-xl bg-gradient-to-br ${service.color} p-0.5 shadow-md`}>
                   <div className="flex h-full w-full items-center justify-center rounded-[10px] bg-background">
