@@ -183,7 +183,12 @@ export default function Home() {
                 </div>
                 <div className="grid grid-cols-2 gap-3 bg-muted/40 p-3 sm:gap-4 sm:p-5">
                   <div className="relative col-span-2 aspect-[16/9] overflow-hidden rounded-xl border border-border bg-background shadow-sm"><Image src="/images/secschoolhub-dashboard.webp" alt="SecSchoolHub headteacher dashboard screenshot" fill sizes="(max-width: 1024px) 100vw, 55vw" className="object-contain object-center"/></div>
-                  <div className="col-span-2 rounded-xl border border-dashed border-border bg-background/80 p-4 text-sm text-muted-foreground">More real SecSchoolHub screens — CA &amp; examinations, fees, library and staff timebook — will be added to this gallery from the supplied screenshots.</div>
+                  {[
+                    {src:"/images/secschoolhub-grading.webp",alt:"SecSchoolHub continuous assessment and examination marks screen",label:"CA & Exams"},
+                    {src:"/images/secschoolhub-fees.webp",alt:"SecSchoolHub school fees and bursar ledger screen",label:"School Fees"},
+                    {src:"/images/secschoolhub-library.webp",alt:"SecSchoolHub library catalogue and loans screen",label:"Library"},
+                    {src:"/images/secschoolhub-timebook.webp",alt:"SecSchoolHub staff timebook and GPS attendance configuration screen",label:"Staff Timebook"}
+                  ].map((im)=><figure key={im.src} className="overflow-hidden rounded-xl border border-border bg-background shadow-sm"><div className="relative aspect-[3/4]"><Image src={im.src} alt={im.alt} fill sizes="(max-width: 1024px) 45vw, 22vw" className="object-contain object-center"/></div><figcaption className="border-t border-border px-3 py-2 text-center text-xs font-medium text-muted-foreground">{im.label}</figcaption></figure>)}
                 </div>
               </div>
             </article>
