@@ -23,7 +23,7 @@ jobs:
         run: npm install
 
       - name: Build Next.js static export
-        run: npx next build
+        run: npx next build --webpack
 
       - name: Deploy to Firebase Hosting
         uses: FirebaseExtended/action-hosting-deploy@v0
