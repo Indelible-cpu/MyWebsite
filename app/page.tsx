@@ -240,7 +240,9 @@ export default function Home() {
                     <a href="https://indemarket.web.app/" target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center justify-center gap-2 rounded-lg border border-border bg-background px-5 py-3 text-sm font-semibold text-foreground hover:bg-muted">Visit IndeMarket <ArrowRight className="h-4 w-4"/></a>
                   </div>
                 </div>
-
+                <ScreenshotRail images={[
+                  {src:"/images/Indemarket-webp.jpg",alt:"IndeMarket marketplace website screenshot"}
+                ]} />
               </div>
             </article>
           </div>
