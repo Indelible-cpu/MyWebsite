@@ -241,7 +241,7 @@ export default function Home() {
                   </div>
                 </div>
                 <ScreenshotRail images={[
-                  {src:"/images/Indemarket-webp.jpg",alt:"IndeMarket marketplace website screenshot"}
+                  {src:"/images/indemarket-home.webp",alt:"IndeMarket marketplace website screenshot"}
                 ]} />
               </div>
             </article>
