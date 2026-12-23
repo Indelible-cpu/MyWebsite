@@ -4,6 +4,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { ArrowRight, CheckCircle2, MonitorSmartphone, Code2, Database, Zap, Layers, Activity, GraduationCap, ShoppingBag } from "lucide-react";
 import { m } from "framer-motion";
+import { SolutionFinder } from "@/components/SolutionFinder";
 
 export default function Home() {
   return (
@@ -249,6 +250,8 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      <SolutionFinder />
 
       {/* CALL TO ACTION */}
       <section className="relative overflow-hidden py-14 sm:py-16 lg:py-20">
