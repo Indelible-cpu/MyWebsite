@@ -18,6 +18,45 @@ const demoRequestUrl = (product: string) => {
   return "https://wa.me/" + DEMO_WHATSAPP + "?text=" + encodeURIComponent(message);
 };
 
+
+type ProductScreenshot = { src: string; alt: string };
+
+function ScreenshotRail({ images }: { images: ProductScreenshot[] }) {
+  return (
+    <div className="min-w-0 bg-muted/20 px-3 py-4 sm:px-4">
+      <div className="mb-2 flex items-center justify-between gap-3 px-1">
+        <span className="font-mono text-[10px] font-semibold uppercase tracking-[0.16em] text-muted-foreground">Product screenshots</span>
+        <span className="shrink-0 text-xs text-muted-foreground">Scroll sideways to explore <span aria-hidden="true">← →</span></span>
+      </div>
+      <div className="flex snap-x snap-mandatory gap-3 overflow-x-auto overscroll-x-contain pb-3 [scrollbar-width:thin]">
+        {images.map((im) => (
+          <a
+            key={im.src}
+            href={im.src}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label={`Open full-size screenshot: ${im.alt}`}
+            className="group relative block w-[min(78vw,320px)] shrink-0 snap-start overflow-hidden rounded-xl border border-border/80 bg-background shadow-sm outline-none transition-shadow hover:shadow-lg focus-visible:ring-2 focus-visible:ring-secondary"
+          >
+            <div className="relative aspect-[9/16] w-full">
+              <Image
+                src={im.src}
+                alt={im.alt}
+                fill
+                sizes="(max-width: 640px) 78vw, 320px"
+                className="object-contain object-center transition-transform duration-300 group-hover:scale-[1.015]"
+              />
+            </div>
+            <div className="border-t border-border/70 px-3 py-2 text-xs text-muted-foreground group-hover:text-foreground">
+              Tap to view full size
+            </div>
+          </a>
+        ))}
+      </div>
+    </div>
+  );
+}
+
 export default function Home() {
   return (
     <>
@@ -136,31 +175,23 @@ export default function Home() {
                   </div>
                   <p className="mt-3 text-xs leading-relaxed text-muted-foreground">Your WhatsApp enquiry is prepared for you to review and send. No production login or customer data is shared.</p>
                 </div>
-                <div className="bg-muted/20 p-3 sm:p-4">
-                  <div className="grid grid-cols-2 gap-2 sm:gap-3">
-                    {[
-                      {src:"/images/Pos.jpg",alt:"MsikaFlo point of sale screen"},
-                      {src:"/images/Dashboard.jpg",alt:"MsikaFlo business dashboard"},
-                      {src:"/images/Storefront.jpg",alt:"MsikaFlo customer storefront"},
-                      {src:"/images/Reports.jpg",alt:"MsikaFlo reports screen"}
-                    ].map((im)=><div key={im.src} className="group relative aspect-[9/16] overflow-hidden rounded-xl border border-border/70 bg-background shadow-sm"><Image src={im.src} alt={im.alt} fill sizes="(max-width: 1024px) 50vw, 25vw" className="object-contain object-center transition-transform duration-300 group-hover:scale-[1.02]"/></div>)}
-                  </div>
-                </div>
+                <ScreenshotRail images={[
+                  {src:"/images/Pos.jpg",alt:"MsikaFlo point of sale screen"},
+                  {src:"/images/Dashboard.jpg",alt:"MsikaFlo business dashboard"},
+                  {src:"/images/Storefront.jpg",alt:"MsikaFlo customer storefront"},
+                  {src:"/images/Reports.jpg",alt:"MsikaFlo reports screen"}
+                ]} />
               </div>
             </article>
 
             <article className="overflow-hidden rounded-3xl border border-border bg-card shadow-sm">
               <div className="grid lg:grid-cols-[1.1fr_0.9fr]">
-                <div className="order-2 bg-muted/20 p-3 sm:p-4 lg:order-1">
-                  <div className="grid grid-cols-2 gap-2 sm:gap-3">
-                    {[
-                      {src:"/images/tb-overview.jpg",alt:"Teachers Bank financial overview"},
-                      {src:"/images/tb-contributions.jpg",alt:"Teachers Bank member contributions"},
-                      {src:"/images/tb-loan-config.jpg",alt:"Teachers Bank loan configuration"},
-                      {src:"/images/tb-report-full.jpg",alt:"Teachers Bank financial report"}
-                    ].map((im)=><div key={im.src} className="group relative aspect-[9/16] overflow-hidden rounded-xl border border-border/70 bg-background shadow-sm"><Image src={im.src} alt={im.alt} fill sizes="(max-width: 1024px) 50vw, 25vw" className="object-contain object-center transition-transform duration-300 group-hover:scale-[1.02]"/></div>)}
-                  </div>
-                </div>
+                <div className="order-2 min-w-0 lg:order-1"><ScreenshotRail images={[
+                  {src:"/images/tb-overview.jpg",alt:"Teachers Bank financial overview"},
+                  {src:"/images/tb-contributions.jpg",alt:"Teachers Bank member contributions"},
+                  {src:"/images/tb-loan-config.jpg",alt:"Teachers Bank loan configuration"},
+                  {src:"/images/tb-report-full.jpg",alt:"Teachers Bank financial report"}
+                ]} /></div>
                 <div className="order-1 flex flex-col justify-center p-6 sm:p-9 lg:order-2 lg:p-10">
                   <p className="mb-2 font-mono text-xs font-semibold uppercase tracking-wider text-secondary">Education Finance</p>
                   <h3 className="font-display text-3xl font-semibold text-foreground">Teachers Bank</h3>
@@ -192,17 +223,13 @@ export default function Home() {
                   </div>
                   <p className="mt-3 text-xs leading-relaxed text-muted-foreground">Your WhatsApp enquiry is prepared for you to review and send. School demonstrations use a safe walkthrough, not real student or staff records.</p>
                 </div>
-                <div className="bg-muted/20 p-3 sm:p-4">
-                  <div className="grid grid-cols-2 gap-2 sm:gap-3">
-                    {[
-                      {src:"/images/secschoolhub-dashboard.webp",alt:"SecSchoolHub headteacher dashboard"},
-                      {src:"/images/secschoolhub-grading.webp",alt:"SecSchoolHub continuous assessment and examination marks"},
-                      {src:"/images/secschoolhub-fees.webp",alt:"SecSchoolHub school fees and bursar ledger"},
-                      {src:"/images/secschoolhub-library.webp",alt:"SecSchoolHub library catalogue and loans"},
-                      {src:"/images/secschoolhub-timebook.webp",alt:"SecSchoolHub staff timebook and GPS attendance configuration"}
-                    ].map((im)=><div key={im.src} className="group relative aspect-[9/16] overflow-hidden rounded-xl border border-border/70 bg-background shadow-sm"><Image src={im.src} alt={im.alt} fill sizes="(max-width: 1024px) 50vw, 25vw" className="object-contain object-center transition-transform duration-300 group-hover:scale-[1.02]"/></div>)}
-                  </div>
-                </div>
+                <ScreenshotRail images={[
+                  {src:"/images/secschoolhub-dashboard.webp",alt:"SecSchoolHub headteacher dashboard"},
+                  {src:"/images/secschoolhub-grading.webp",alt:"SecSchoolHub continuous assessment and examination marks"},
+                  {src:"/images/secschoolhub-fees.webp",alt:"SecSchoolHub school fees and bursar ledger"},
+                  {src:"/images/secschoolhub-library.webp",alt:"SecSchoolHub library catalogue and loans"},
+                  {src:"/images/secschoolhub-timebook.webp",alt:"SecSchoolHub staff timebook and GPS attendance configuration"}
+                ]} />
               </div>
             </article>
 
@@ -219,11 +246,9 @@ export default function Home() {
                     <a href="https://indemarket.web.app/" target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center justify-center gap-2 rounded-lg border border-border bg-background px-5 py-3 text-sm font-semibold text-foreground hover:bg-muted">Visit IndeMarket <ArrowRight className="h-4 w-4"/></a>
                   </div>
                 </div>
-                <div className="flex justify-center rounded-2xl bg-muted/30 p-3 sm:p-5">
-                  <div className="relative aspect-[300/520] w-full max-w-[300px] overflow-hidden rounded-[1.4rem] border border-border bg-background shadow-xl">
-                    <Image src="/images/indemarket-home.webp" alt="IndeMarket mobile homepage showing the marketplace banner, popular product categories and mobile navigation" fill sizes="(max-width: 1024px) 80vw, 300px" className="object-contain object-center"/>
-                  </div>
-                </div>
+                <ScreenshotRail images={[
+                  {src:"/images/indemarket-home.webp",alt:"IndeMarket mobile homepage showing the marketplace banner, popular product categories and mobile navigation"}
+                ]} />
               </div>
             </article>
           </div>
