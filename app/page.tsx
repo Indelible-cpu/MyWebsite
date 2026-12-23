@@ -107,85 +107,91 @@ export default function Home() {
         </div>
       </section>
 
-      {/* PROPRIETARY PRODUCT ECOSYSTEM */}
-      <section className="relative py-14 sm:py-16 lg:py-20">
+      {/* VISUAL PRODUCT SHOWCASE — inspired by the screenshot-led Cyberpond layout */}
+      <section id="products" className="relative border-y border-border bg-slate-50/80 py-16 sm:py-20 dark:bg-slate-900/30">
         <div className="container mx-auto px-4 md:px-6">
-          <div className="mx-auto mb-12 max-w-3xl text-center sm:mb-16">
-            <p className="font-mono text-xs uppercase tracking-wider text-secondary font-semibold mb-2">Platform Portfolio</p>
-            <h2 className="font-display text-3xl sm:text-4xl lg:text-5xl font-semibold mb-4 text-foreground">
-              Proprietary Software Products
-            </h2>
-            <p className="text-base sm:text-lg text-slate-600 dark:text-slate-300 max-w-2xl mx-auto leading-relaxed">
-              Independent platforms engineered, maintained, and deployed by Indelible Technologies to address real operational needs.
-            </p>
+          <div className="mx-auto mb-12 max-w-3xl text-center">
+            <p className="mb-3 font-mono text-xs font-semibold uppercase tracking-[0.18em] text-secondary">Made and maintained by Indelible Technologies</p>
+            <h2 className="font-display text-3xl font-semibold tracking-tight text-foreground sm:text-4xl lg:text-5xl">Real software. Real screens. Built for real work.</h2>
+            <p className="mx-auto mt-4 max-w-2xl text-base leading-relaxed text-muted-foreground sm:text-lg">Explore the platforms through screenshots from the products themselves, then open a live product or request a guided demonstration.</p>
           </div>
 
-          <div className="grid gap-5 md:grid-cols-2 xl:grid-cols-4 xl:gap-6">
-            {[
-              { title: "Teachers Bank", category: "Education Finance", desc: "A robust financial management solution for schools, training institutions, and member-based groups.", icon: Activity, href: "/solutions#teachersbank", external: false },
-              { title: "MsikaFlo", category: "Retail & Commerce", desc: "Retail point-of-sale, inventory control, and multi-channel shop management tools.", icon: MonitorSmartphone, href: "/solutions#msikaflo", external: false },
-              { title: "SecSchoolHub", category: "Academic Administration", desc: "Secondary school management hub for student records, academic grading, and fee administration.", icon: GraduationCap, href: "/solutions#secschoolhub", external: false },
-              { title: "IndeMarket", category: "Digital Marketplace", desc: "Digital multi-vendor marketplace connecting local merchants, institutions, and consumers.", icon: ShoppingBag, href: "https://indemarket.vercel.app/", external: true },
-            ].map((product, i) => (
-              <m.div 
-                key={i}
-                initial={{ opacity: 0, y: 16 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ duration: 0.45, delay: i * 0.08 }}
-                className="group rounded-xl border border-border bg-card p-6 shadow-sm transition-all duration-300 hover:border-secondary/50 hover:shadow-md flex flex-col justify-between"
-              >
-                <div>
-                  <div className="flex items-center justify-between mb-4">
-                    <span className="font-mono text-xs font-semibold text-secondary uppercase tracking-wider">{product.category}</span>
-                    <div className="w-9 h-9 rounded-lg bg-muted flex items-center justify-center text-foreground">
-                      <product.icon className="h-4 w-4" />
-                    </div>
+          <div className="space-y-10">
+            <article className="overflow-hidden rounded-3xl border border-border bg-card shadow-sm">
+              <div className="grid lg:grid-cols-[0.9fr_1.1fr]">
+                <div className="flex flex-col justify-center p-6 sm:p-9 lg:p-10">
+                  <p className="mb-2 font-mono text-xs font-semibold uppercase tracking-wider text-secondary">Retail &amp; Commerce</p>
+                  <h3 className="font-display text-3xl font-semibold text-foreground">MsikaFlo</h3>
+                  <p className="mt-3 leading-relaxed text-muted-foreground">Sales, stock, credit and shop operations in one place, with offline-first workflows and a connected customer storefront.</p>
+                  <ul className="mt-5 grid gap-2 text-sm text-foreground/85 sm:grid-cols-2">
+                    {["Point of sale and receipts","Stock control and product finder","Reports and profit tracking","Online shop storefront"].map(x=><li key={x} className="flex gap-2"><CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-emerald-600"/>{x}</li>)}
+                  </ul>
+                  <div className="mt-7 flex flex-wrap gap-3">
+                    <a href="https://msikaflo.web.app" target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center gap-2 rounded-lg bg-primary px-5 py-3 text-sm font-semibold text-primary-foreground">Explore MsikaFlo <ArrowRight className="h-4 w-4"/></a>
+                    <Link href="/contact?subject=MsikaFlo%20guided%20demo" className="inline-flex min-h-11 items-center gap-2 rounded-lg border border-border px-5 py-3 text-sm font-semibold text-foreground hover:bg-muted">Request a Demo <ArrowRight className="h-4 w-4"/></Link>
                   </div>
-                  <h3 className="font-display text-2xl font-semibold mb-2.5 text-foreground">{product.title}</h3>
-                  <p className="font-sans text-sm text-slate-600 dark:text-slate-300 leading-relaxed mb-6">{product.desc}</p>
                 </div>
-                <Link
-                  href={product.href}
-                  target={product.external ? "_blank" : undefined}
-                  rel={product.external ? "noopener noreferrer" : undefined}
-                  className="font-mono text-xs font-semibold text-secondary inline-flex items-center gap-1.5 group-hover:gap-2 transition-all"
-                >
-                  {product.external ? "Visit Platform" : "View Solution"} <ArrowRight className="h-3.5 w-3.5" />
-                </Link>
-              </m.div>
-            ))}
-          </div>
-        </div>
-      </section>
+                <div className="grid grid-cols-2 gap-3 bg-muted/40 p-3 sm:gap-4 sm:p-5">
+                  {[
+                    {src:"/images/Pos.jpg",alt:"MsikaFlo point of sale screen",wide:true},
+                    {src:"/images/Dashboard.jpg",alt:"MsikaFlo business dashboard"},
+                    {src:"/images/Storefront.jpg",alt:"MsikaFlo customer storefront"},
+                    {src:"/images/Reports.jpg",alt:"MsikaFlo reports screen"}
+                  ].map((im,i)=><div key={im.src} className={`relative overflow-hidden rounded-xl border border-border bg-background shadow-sm ${i===0?"col-span-2 aspect-[16/8]":"aspect-[4/3]"}`}><Image src={im.src} alt={im.alt} fill sizes="(max-width: 1024px) 50vw, 30vw" className="object-contain object-center transition-transform duration-500 hover:scale-[1.03]"/></div>)}
+                </div>
+              </div>
+            </article>
 
-      {/* LIVE PRODUCT DEMONSTRATION */}
-      <section className="border-y border-emerald-500/20 bg-emerald-500/[0.04] py-14 sm:py-16 lg:py-20">
-        <div className="container mx-auto grid items-center gap-10 px-4 md:px-6 lg:grid-cols-2 lg:gap-14">
-          <div className="relative min-h-[280px] overflow-hidden rounded-2xl border border-border bg-card shadow-xl sm:min-h-[360px]">
-            <Image
-              src="/images/Storefront.jpg"
-              alt="MsikaFlo online storefront interface"
-              fill
-              sizes="(max-width: 1024px) 100vw, 50vw"
-              className="object-cover object-top"
-            />
-          </div>
-          <div className="max-w-xl">
-            <p className="mb-3 font-mono text-xs font-semibold uppercase tracking-wider text-emerald-600 dark:text-emerald-400">See a product in action</p>
-            <h2 className="mb-4 font-display text-3xl font-semibold tracking-tight text-foreground sm:text-4xl">Explore MsikaFlo, built for everyday retail.</h2>
-            <p className="mb-6 text-base leading-relaxed text-muted-foreground sm:text-lg">
-              See how sales, stock control, business reports and an online storefront come together in one retail platform. Explore the public experience or arrange a guided walkthrough of the management system.
-            </p>
-            <div className="flex flex-col gap-3 sm:flex-row">
-              <a href="https://msikaflo.web.app" target="_blank" rel="noopener noreferrer" className="inline-flex min-h-12 items-center justify-center gap-2 rounded-lg bg-emerald-600 px-6 py-3 font-semibold text-white transition-colors hover:bg-emerald-700">
-                Explore MsikaFlo <ArrowRight className="h-4 w-4" />
-              </a>
-              <Link href="/contact?subject=MsikaFlo" className="inline-flex min-h-12 items-center justify-center gap-2 rounded-lg border border-border bg-background px-6 py-3 font-semibold text-foreground transition-colors hover:bg-muted">
-                Request a Guided Demo <ArrowRight className="h-4 w-4" />
-              </Link>
-            </div>
-            <p className="mt-4 text-xs leading-relaxed text-muted-foreground">The public storefront and a guided management-system demonstration are separate experiences.</p>
+            <article className="overflow-hidden rounded-3xl border border-border bg-card shadow-sm">
+              <div className="grid lg:grid-cols-[1.1fr_0.9fr]">
+                <div className="order-2 grid grid-cols-2 gap-3 bg-muted/40 p-3 sm:gap-4 sm:p-5 lg:order-1">
+                  {[
+                    {src:"/images/tb-overview.jpg",alt:"Teachers Bank financial overview",wide:true},
+                    {src:"/images/tb-contributions.jpg",alt:"Teachers Bank member contributions"},
+                    {src:"/images/tb-loan-config.jpg",alt:"Teachers Bank loan configuration"},
+                    {src:"/images/tb-report-full.jpg",alt:"Teachers Bank financial report"}
+                  ].map((im,i)=><div key={im.src} className={`relative overflow-hidden rounded-xl border border-border bg-background shadow-sm ${i===0?"col-span-2 aspect-[16/8]":"aspect-[4/3]"}`}><Image src={im.src} alt={im.alt} fill sizes="(max-width: 1024px) 50vw, 30vw" className="object-contain object-center transition-transform duration-500 hover:scale-[1.03]"/></div>)}
+                </div>
+                <div className="order-1 flex flex-col justify-center p-6 sm:p-9 lg:order-2 lg:p-10">
+                  <p className="mb-2 font-mono text-xs font-semibold uppercase tracking-wider text-secondary">Education Finance</p>
+                  <h3 className="font-display text-3xl font-semibold text-foreground">Teachers Bank</h3>
+                  <p className="mt-3 leading-relaxed text-muted-foreground">A financial management platform for member-based groups and institutions, bringing contributions, savings, loans and reporting together.</p>
+                  <ul className="mt-5 grid gap-2 text-sm text-foreground/85">
+                    {["Member contributions and savings","Loan applications and approvals","Financial reports and reconciliation","Audit trails and role-based access"].map(x=><li key={x} className="flex gap-2"><CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-emerald-600"/>{x}</li>)}
+                  </ul>
+                  <div className="mt-7 flex flex-wrap gap-3">
+                    <a href="https://teachers-bank.vercel.app/" target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center gap-2 rounded-lg bg-primary px-5 py-3 text-sm font-semibold text-primary-foreground">Explore Teachers Bank <ArrowRight className="h-4 w-4"/></a>
+                    <Link href="/contact?subject=Teachers%20Bank%20guided%20demo" className="inline-flex min-h-11 items-center gap-2 rounded-lg border border-border px-5 py-3 text-sm font-semibold text-foreground hover:bg-muted">Request a Demo <ArrowRight className="h-4 w-4"/></Link>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article className="overflow-hidden rounded-3xl border border-border bg-card shadow-sm">
+              <div className="grid lg:grid-cols-[0.9fr_1.1fr]">
+                <div className="flex flex-col justify-center p-6 sm:p-9 lg:p-10">
+                  <p className="mb-2 font-mono text-xs font-semibold uppercase tracking-wider text-secondary">Academic Administration</p>
+                  <h3 className="font-display text-3xl font-semibold text-foreground">SecSchoolHub</h3>
+                  <p className="mt-3 leading-relaxed text-muted-foreground">A school platform for student records, staff, continuous assessment, examinations, fees, library services and attendance.</p>
+                  <ul className="mt-5 grid gap-2 text-sm text-foreground/85 sm:grid-cols-2">
+                    {["Student and staff records","CA, exams and report cards","Fees and bursar ledger","Library and staff timebook"].map(x=><li key={x} className="flex gap-2"><CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-emerald-600"/>{x}</li>)}
+                  </ul>
+                  <div className="mt-7 flex flex-wrap gap-3">
+                    <a href="https://secschoolhub.web.app/" target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center gap-2 rounded-lg bg-primary px-5 py-3 text-sm font-semibold text-primary-foreground">Explore SecSchoolHub <ArrowRight className="h-4 w-4"/></a>
+                    <Link href="/contact?subject=SecSchoolHub%20guided%20demo" className="inline-flex min-h-11 items-center gap-2 rounded-lg border border-border px-5 py-3 text-sm font-semibold text-foreground hover:bg-muted">Request a School Demo <ArrowRight className="h-4 w-4"/></Link>
+                  </div>
+                </div>
+                <div className="grid grid-cols-2 gap-3 bg-muted/40 p-3 sm:gap-4 sm:p-5">
+                  <div className="relative col-span-2 aspect-[16/9] overflow-hidden rounded-xl border border-border bg-background shadow-sm"><Image src="/images/secschoolhub-dashboard.webp" alt="SecSchoolHub headteacher dashboard screenshot" fill sizes="(max-width: 1024px) 100vw, 55vw" className="object-contain object-center"/></div>
+                  <div className="col-span-2 rounded-xl border border-dashed border-border bg-background/80 p-4 text-sm text-muted-foreground">More real SecSchoolHub screens — CA &amp; examinations, fees, library and staff timebook — will be added to this gallery from the supplied screenshots.</div>
+                </div>
+              </div>
+            </article>
+
+            <article className="flex flex-col gap-5 rounded-3xl border border-border bg-card p-6 shadow-sm sm:flex-row sm:items-center sm:justify-between sm:p-8">
+              <div className="max-w-2xl"><p className="mb-2 font-mono text-xs font-semibold uppercase tracking-wider text-secondary">Digital Marketplace</p><h3 className="font-display text-2xl font-semibold text-foreground">IndeMarket</h3><p className="mt-2 text-muted-foreground">A digital marketplace connecting local merchants, products and customers.</p></div>
+              <a href="https://indemarket.vercel.app/" target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 shrink-0 items-center justify-center gap-2 rounded-lg border border-border px-5 py-3 text-sm font-semibold text-foreground hover:bg-muted">Visit IndeMarket <ArrowRight className="h-4 w-4"/></a>
+            </article>
           </div>
         </div>
       </section>
