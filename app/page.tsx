@@ -71,14 +71,6 @@ export default function Home() {
                 </Link>
               </m.div>
 
-              {/* Context Footer */}
-              <div className="mt-8 flex flex-wrap items-center gap-x-5 gap-y-2 font-mono text-xs text-muted-foreground">
-                <span className="inline-flex items-center gap-1.5">
-                  <span className="h-2 w-2 rounded-full bg-emerald-500" /> Based in Mangochi, Malawi
-                </span>
-                <span>•</span>
-                <span>Enterprise &amp; SMB Systems</span>
-              </div>
             </div>
 
             {/* Founder & Engineering Workstation Visual */}
@@ -144,26 +136,30 @@ export default function Home() {
                   </div>
                   <p className="mt-3 text-xs leading-relaxed text-muted-foreground">Your WhatsApp enquiry is prepared for you to review and send. No production login or customer data is shared.</p>
                 </div>
-                <div className="grid grid-cols-2 gap-3 bg-muted/40 p-3 sm:gap-4 sm:p-5">
-                  {[
-                    {src:"/images/Pos.jpg",alt:"MsikaFlo point of sale screen",wide:true},
-                    {src:"/images/Dashboard.jpg",alt:"MsikaFlo business dashboard"},
-                    {src:"/images/Storefront.jpg",alt:"MsikaFlo customer storefront"},
-                    {src:"/images/Reports.jpg",alt:"MsikaFlo reports screen"}
-                  ].map((im,i)=><div key={im.src} className={`relative overflow-hidden rounded-xl border border-border bg-background shadow-sm ${i===0?"col-span-2 aspect-[16/8]":"aspect-[4/3]"}`}><Image src={im.src} alt={im.alt} fill sizes="(max-width: 1024px) 50vw, 30vw" className="object-contain object-center transition-transform duration-500 hover:scale-[1.03]"/></div>)}
+                <div className="bg-muted/20 p-3 sm:p-4">
+                  <div className="grid grid-cols-2 gap-2 sm:gap-3">
+                    {[
+                      {src:"/images/Pos.jpg",alt:"MsikaFlo point of sale screen"},
+                      {src:"/images/Dashboard.jpg",alt:"MsikaFlo business dashboard"},
+                      {src:"/images/Storefront.jpg",alt:"MsikaFlo customer storefront"},
+                      {src:"/images/Reports.jpg",alt:"MsikaFlo reports screen"}
+                    ].map((im)=><div key={im.src} className="group relative aspect-[9/16] overflow-hidden rounded-xl border border-border/70 bg-background shadow-sm"><Image src={im.src} alt={im.alt} fill sizes="(max-width: 1024px) 50vw, 25vw" className="object-contain object-center transition-transform duration-300 group-hover:scale-[1.02]"/></div>)}
+                  </div>
                 </div>
               </div>
             </article>
 
             <article className="overflow-hidden rounded-3xl border border-border bg-card shadow-sm">
               <div className="grid lg:grid-cols-[1.1fr_0.9fr]">
-                <div className="order-2 grid grid-cols-2 gap-3 bg-muted/40 p-3 sm:gap-4 sm:p-5 lg:order-1">
-                  {[
-                    {src:"/images/tb-overview.jpg",alt:"Teachers Bank financial overview",wide:true},
-                    {src:"/images/tb-contributions.jpg",alt:"Teachers Bank member contributions"},
-                    {src:"/images/tb-loan-config.jpg",alt:"Teachers Bank loan configuration"},
-                    {src:"/images/tb-report-full.jpg",alt:"Teachers Bank financial report"}
-                  ].map((im,i)=><div key={im.src} className={`relative overflow-hidden rounded-xl border border-border bg-background shadow-sm ${i===0?"col-span-2 aspect-[16/8]":"aspect-[4/3]"}`}><Image src={im.src} alt={im.alt} fill sizes="(max-width: 1024px) 50vw, 30vw" className="object-contain object-center transition-transform duration-500 hover:scale-[1.03]"/></div>)}
+                <div className="order-2 bg-muted/20 p-3 sm:p-4 lg:order-1">
+                  <div className="grid grid-cols-2 gap-2 sm:gap-3">
+                    {[
+                      {src:"/images/tb-overview.jpg",alt:"Teachers Bank financial overview"},
+                      {src:"/images/tb-contributions.jpg",alt:"Teachers Bank member contributions"},
+                      {src:"/images/tb-loan-config.jpg",alt:"Teachers Bank loan configuration"},
+                      {src:"/images/tb-report-full.jpg",alt:"Teachers Bank financial report"}
+                    ].map((im)=><div key={im.src} className="group relative aspect-[9/16] overflow-hidden rounded-xl border border-border/70 bg-background shadow-sm"><Image src={im.src} alt={im.alt} fill sizes="(max-width: 1024px) 50vw, 25vw" className="object-contain object-center transition-transform duration-300 group-hover:scale-[1.02]"/></div>)}
+                  </div>
                 </div>
                 <div className="order-1 flex flex-col justify-center p-6 sm:p-9 lg:order-2 lg:p-10">
                   <p className="mb-2 font-mono text-xs font-semibold uppercase tracking-wider text-secondary">Education Finance</p>
@@ -196,21 +192,23 @@ export default function Home() {
                   </div>
                   <p className="mt-3 text-xs leading-relaxed text-muted-foreground">Your WhatsApp enquiry is prepared for you to review and send. School demonstrations use a safe walkthrough, not real student or staff records.</p>
                 </div>
-                <div className="grid grid-cols-2 gap-3 bg-muted/40 p-3 sm:gap-4 sm:p-5">
-                  <div className="relative col-span-2 aspect-[16/9] overflow-hidden rounded-xl border border-border bg-background shadow-sm"><Image src="/images/secschoolhub-dashboard.webp" alt="SecSchoolHub headteacher dashboard screenshot" fill sizes="(max-width: 1024px) 100vw, 55vw" className="object-contain object-center"/></div>
-                  {[
-                    {src:"/images/secschoolhub-grading.webp",alt:"SecSchoolHub continuous assessment and examination marks screen",label:"CA & Exams"},
-                    {src:"/images/secschoolhub-fees.webp",alt:"SecSchoolHub school fees and bursar ledger screen",label:"School Fees"},
-                    {src:"/images/secschoolhub-library.webp",alt:"SecSchoolHub library catalogue and loans screen",label:"Library"},
-                    {src:"/images/secschoolhub-timebook.webp",alt:"SecSchoolHub staff timebook and GPS attendance configuration screen",label:"Staff Timebook"}
-                  ].map((im)=><figure key={im.src} className="overflow-hidden rounded-xl border border-border bg-background shadow-sm"><div className="relative aspect-[3/4]"><Image src={im.src} alt={im.alt} fill sizes="(max-width: 1024px) 45vw, 22vw" className="object-contain object-center"/></div><figcaption className="border-t border-border px-3 py-2 text-center text-xs font-medium text-muted-foreground">{im.label}</figcaption></figure>)}
+                <div className="bg-muted/20 p-3 sm:p-4">
+                  <div className="grid grid-cols-2 gap-2 sm:gap-3">
+                    {[
+                      {src:"/images/secschoolhub-dashboard.webp",alt:"SecSchoolHub headteacher dashboard"},
+                      {src:"/images/secschoolhub-grading.webp",alt:"SecSchoolHub continuous assessment and examination marks"},
+                      {src:"/images/secschoolhub-fees.webp",alt:"SecSchoolHub school fees and bursar ledger"},
+                      {src:"/images/secschoolhub-library.webp",alt:"SecSchoolHub library catalogue and loans"},
+                      {src:"/images/secschoolhub-timebook.webp",alt:"SecSchoolHub staff timebook and GPS attendance configuration"}
+                    ].map((im)=><div key={im.src} className="group relative aspect-[9/16] overflow-hidden rounded-xl border border-border/70 bg-background shadow-sm"><Image src={im.src} alt={im.alt} fill sizes="(max-width: 1024px) 50vw, 25vw" className="object-contain object-center transition-transform duration-300 group-hover:scale-[1.02]"/></div>)}
+                  </div>
                 </div>
               </div>
             </article>
 
             <article className="flex flex-col gap-5 rounded-3xl border border-border bg-card p-6 shadow-sm sm:flex-row sm:items-center sm:justify-between sm:p-8">
               <div className="max-w-2xl"><p className="mb-2 font-mono text-xs font-semibold uppercase tracking-wider text-secondary">Digital Marketplace</p><h3 className="font-display text-2xl font-semibold text-foreground">IndeMarket</h3><p className="mt-2 text-muted-foreground">A digital marketplace connecting local merchants, products and customers.</p></div>
-              <a href="https://indemarket.vercel.app/" target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 shrink-0 items-center justify-center gap-2 rounded-lg border border-border px-5 py-3 text-sm font-semibold text-foreground hover:bg-muted">Visit IndeMarket <ArrowRight className="h-4 w-4"/></a>
+              <a href="https://indemarket.web.app/" target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 shrink-0 items-center justify-center gap-2 rounded-lg border border-border px-5 py-3 text-sm font-semibold text-foreground hover:bg-muted">Visit IndeMarket <ArrowRight className="h-4 w-4"/></a>
             </article>
           </div>
         </div>

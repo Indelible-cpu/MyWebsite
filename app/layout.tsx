@@ -228,7 +228,7 @@ const jsonLd = {
       "name": "IndeMarket",
       "operatingSystem": "Web, Mobile",
       "applicationCategory": "ShoppingApplication",
-      "url": "https://indemarket.vercel.app/",
+      "url": "https://indemarket.web.app/",
       "description":
         "Modern digital marketplace platform connecting local vendors, consumers, and institutions with seamless cataloging and order management.",
       "creator": {
