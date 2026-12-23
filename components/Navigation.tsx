@@ -70,7 +70,7 @@ export function Navigation() {
                 Indelible Technologies
               </span>
               <span className="font-mono text-[10px] sm:text-[11px] font-medium text-secondary tracking-wider mt-1">
-                innovate.build.empower
+                Innovate. Build. Empower.
               </span>
             </div>
           </Link>

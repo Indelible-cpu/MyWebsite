@@ -17,6 +17,7 @@ export default function Sitemap() {
         { label: "Solutions", href: "/solutions" },
         { label: "Portfolio & Case Studies", href: "/portfolio" },
         { label: "Pricing & Quotes", href: "/pricing" },
+        { label: "FAQs", href: "/faq" },
         { label: "Contact Us", href: "/contact" },
       ],
     },
