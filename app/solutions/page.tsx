@@ -125,9 +125,14 @@ export default function Solutions() {
                   </li>
                 ))}
               </ul>
-              <a href="https://msikaflo.web.app" target="_blank" rel="noopener noreferrer" className="bg-emerald-600 hover:bg-emerald-700 text-white px-6 py-3 rounded-lg font-semibold transition-all inline-flex items-center gap-2">
-                Open Live Storefront <ArrowRight className="h-4 w-4" />
-              </a>
+              <div className="flex flex-wrap gap-3">
+                <a href="https://msikaflo.web.app" target="_blank" rel="noopener noreferrer" className="bg-emerald-600 hover:bg-emerald-700 text-white px-6 py-3 rounded-lg font-semibold transition-all inline-flex items-center gap-2">
+                  Explore MsikaFlo <ArrowRight className="h-4 w-4" />
+                </a>
+                <Link href="/contact?subject=MsikaFlo" className="border border-border hover:bg-muted text-foreground px-6 py-3 rounded-lg font-semibold transition-all inline-flex items-center gap-2">
+                  Request a Guided Demo <ArrowRight className="h-4 w-4" />
+                </Link>
+              </div>
             </m.div>
           </div>
         </div>

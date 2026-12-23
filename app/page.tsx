@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import Image from "next/image";
-import { ArrowRight, CheckCircle2, MonitorSmartphone, Code2, Database, Zap, Layers, Activity, GraduationCap, ShoppingBag } from "lucide-react";
+import { ArrowRight, CheckCircle2, MonitorSmartphone, Code2, Database, Zap, Layers, Activity, GraduationCap, ShoppingBag, Bot, Workflow } from "lucide-react";
 import { m } from "framer-motion";
 import { SolutionFinder } from "@/components/SolutionFinder";
 
@@ -102,6 +102,7 @@ export default function Home() {
             <span>[ Database Architecture ]</span>
             <span>[ Enterprise Management ]</span>
             <span>[ Digital Product Design ]</span>
+            <span>[ AI &amp; Workflow Automation ]</span>
           </div>
         </div>
       </section>
@@ -158,6 +159,37 @@ export default function Home() {
         </div>
       </section>
 
+      {/* LIVE PRODUCT DEMONSTRATION */}
+      <section className="border-y border-emerald-500/20 bg-emerald-500/[0.04] py-14 sm:py-16 lg:py-20">
+        <div className="container mx-auto grid items-center gap-10 px-4 md:px-6 lg:grid-cols-2 lg:gap-14">
+          <div className="relative min-h-[280px] overflow-hidden rounded-2xl border border-border bg-card shadow-xl sm:min-h-[360px]">
+            <Image
+              src="/images/Storefront.jpg"
+              alt="MsikaFlo online storefront interface"
+              fill
+              sizes="(max-width: 1024px) 100vw, 50vw"
+              className="object-cover object-top"
+            />
+          </div>
+          <div className="max-w-xl">
+            <p className="mb-3 font-mono text-xs font-semibold uppercase tracking-wider text-emerald-600 dark:text-emerald-400">See a product in action</p>
+            <h2 className="mb-4 font-display text-3xl font-semibold tracking-tight text-foreground sm:text-4xl">Explore MsikaFlo, built for everyday retail.</h2>
+            <p className="mb-6 text-base leading-relaxed text-muted-foreground sm:text-lg">
+              See how sales, stock control, business reports and an online storefront come together in one retail platform. Explore the public experience or arrange a guided walkthrough of the management system.
+            </p>
+            <div className="flex flex-col gap-3 sm:flex-row">
+              <a href="https://msikaflo.web.app" target="_blank" rel="noopener noreferrer" className="inline-flex min-h-12 items-center justify-center gap-2 rounded-lg bg-emerald-600 px-6 py-3 font-semibold text-white transition-colors hover:bg-emerald-700">
+                Explore MsikaFlo <ArrowRight className="h-4 w-4" />
+              </a>
+              <Link href="/contact?subject=MsikaFlo" className="inline-flex min-h-12 items-center justify-center gap-2 rounded-lg border border-border bg-background px-6 py-3 font-semibold text-foreground transition-colors hover:bg-muted">
+                Request a Guided Demo <ArrowRight className="h-4 w-4" />
+              </Link>
+            </div>
+            <p className="mt-4 text-xs leading-relaxed text-muted-foreground">The public storefront and a guided management-system demonstration are separate experiences.</p>
+          </div>
+        </div>
+      </section>
+
       {/* WHY CHOOSE US / SERVICES OVERVIEW */}
       <section className="relative overflow-hidden bg-slate-900 dark:bg-slate-950 py-14 sm:py-16 lg:py-20 text-white border-y border-slate-800">
         <div className="container mx-auto px-4 md:px-6 relative z-10">
@@ -199,7 +231,9 @@ export default function Home() {
                 { title: "Web Engineering", desc: "Production websites & web applications", icon: Code2 },
                 { title: "Custom Software", desc: "Bespoke workflow & operating systems", icon: Layers },
                 { title: "Data Architecture", desc: "Secure databases & reporting hubs", icon: Database },
-                { title: "Technical Advisory", desc: "Digital roadmaps & feasibility planning", icon: Zap }
+                { title: "Technical Advisory", desc: "Digital roadmaps & feasibility planning", icon: Zap },
+                { title: "AI & Workflow Automation", desc: "Practical AI features and repeatable business workflows", icon: Bot },
+                { title: "API & System Integration", desc: "Connected tools, services and data workflows", icon: Workflow }
               ].map((service, i) => (
                 <div key={i} className="bg-white/5 border border-white/10 p-5 rounded-xl hover:bg-white/10 transition-colors">
                   <service.icon className="h-6 w-6 text-secondary mb-3" />
