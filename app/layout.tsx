@@ -11,14 +11,14 @@ import { ProductAdToast } from "@/components/ProductAdToast";
 const spaceGrotesk = Space_Grotesk({
   subsets: ["latin"],
   display: "swap",
-  variable: "--font-display",
+  variable: "--font-space",
   weight: ["500", "600", "700"],
 });
 
 const inter = Inter({
   subsets: ["latin"],
   display: "swap",
-  variable: "--font-sans",
+  variable: "--font-inter",
   weight: ["400", "500", "600"],
 });
 
