@@ -1,0 +1,14 @@
+{
+  "projects": {
+    "default": "indelible-tech"
+  },
+  "targets": {
+    "indelible-tech": {
+      "hosting": {
+        "indelibletechmw": [
+          "indelibletechmw"
+        ]
+      }
+    }
+  }
+}

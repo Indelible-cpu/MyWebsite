@@ -1,0 +1,125 @@
+@import "tailwindcss";
+@import "tailwindcss/theme.css";
+
+:root {
+  --background: #ffffff;
+  --foreground: #090d16;
+  --body: #334155;
+  
+  --primary: #0F172A;
+  --primary-foreground: #ffffff;
+  
+  --secondary: #1D4ED8;
+  --secondary-foreground: #ffffff;
+  
+  --accent: #0284c7;
+  --accent-foreground: #ffffff;
+  
+  --success: #059669;
+  --success-foreground: #ffffff;
+
+  --muted: #f8fafc;
+  --muted-foreground: #475569;
+  
+  --border: #e2e8f0;
+  --card: #ffffff;
+  
+  --radius: 0.75rem;
+}
+
+.dark {
+  --background: #020617; /* Very dark slate */
+  --foreground: #f8fafc;
+  --body: #e2e8f0;
+  
+  --primary: #2563eb;
+  --primary-foreground: #ffffff;
+  
+  --secondary: #3b82f6;
+  --secondary-foreground: #ffffff;
+  
+  --accent: #38bdf8;
+  --accent-foreground: #0f172a;
+  
+  --success: #10b981;
+  --success-foreground: #ffffff;
+
+  --muted: #1e293b;
+  --muted-foreground: #cbd5e1;
+  
+  --border: #1e293b;
+  --card: #0b1120;
+}
+
+@theme {
+  --font-display: var(--font-display), "Space Grotesk", system-ui, -apple-system, sans-serif;
+  --font-sans: var(--font-sans), "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-mono: var(--font-mono), "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-body: var(--body);
+  
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  
+  --color-success: var(--success);
+  --color-success-foreground: var(--success-foreground);
+
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  
+  --color-border: var(--border);
+  --color-card: var(--card);
+
+  --radius-lg: var(--radius);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-sm: calc(var(--radius) - 4px);
+}
+
+@layer base {
+  * {
+    border-color: var(--border);
+  }
+  html {
+    font-family: var(--font-sans), "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  }
+  body {
+    background-color: var(--background);
+    color: var(--foreground);
+    font-family: var(--font-sans), "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    line-height: 1.6;
+    letter-spacing: 0;
+  }
+  
+  /* Space Grotesk for headings: deliberate, unforced hierarchy */
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display), "Space Grotesk", system-ui, sans-serif;
+    letter-spacing: -0.015em;
+    font-weight: 600;
+  }
+  
+  code, kbd, samp, pre {
+    font-family: var(--font-mono), "JetBrains Mono", monospace;
+  }
+}
+
+.glass {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+.dark .glass {
+  background: rgba(15, 23, 42, 0.4);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
