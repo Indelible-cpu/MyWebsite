@@ -23,12 +23,12 @@ type ProductScreenshot = { src: string; alt: string };
 
 function ScreenshotRail({ images }: { images: ProductScreenshot[] }) {
   return (
-    <div className="min-w-0 bg-muted/20 px-3 py-4 sm:px-4">
-      <div className="mb-2 flex items-center justify-between gap-3 px-1">
+    <div className="min-w-0 w-full bg-muted/20 px-0 py-0">
+      <div className="mb-2 flex items-center justify-between gap-3 px-4 pt-4 sm:px-6">
         <span className="font-mono text-[10px] font-semibold uppercase tracking-[0.16em] text-muted-foreground">Product screenshots</span>
         <span className="shrink-0 text-xs text-muted-foreground">Scroll sideways to explore <span aria-hidden="true">← →</span></span>
       </div>
-      <div className="flex snap-x snap-mandatory gap-3 overflow-x-auto overscroll-x-contain pb-3 [scrollbar-width:thin]">
+      <div className="flex snap-x snap-mandatory gap-0 overflow-x-auto overscroll-x-contain pb-0 [scrollbar-width:thin]">
         {images.map((im) => (
           <a
             key={im.src}
@@ -36,9 +36,9 @@ function ScreenshotRail({ images }: { images: ProductScreenshot[] }) {
             target="_blank"
             rel="noopener noreferrer"
             aria-label={`Open full-size screenshot: ${im.alt}`}
-            className="group relative block w-[min(78vw,320px)] shrink-0 snap-start overflow-hidden rounded-xl border border-border/80 bg-background shadow-sm outline-none transition-shadow hover:shadow-lg focus-visible:ring-2 focus-visible:ring-secondary"
+            className="group relative block w-full shrink-0 snap-start overflow-hidden border-0 border-y border-border/70 bg-background shadow-none outline-none transition-shadow hover:shadow-lg focus-visible:ring-2 focus-visible:ring-secondary"
           >
-            <div className="relative aspect-[9/16] w-full">
+            <div className="relative aspect-[4/3] w-full">
               <Image
                 src={im.src}
                 alt={im.alt}
@@ -47,7 +47,7 @@ function ScreenshotRail({ images }: { images: ProductScreenshot[] }) {
                 className="object-contain object-center transition-transform duration-300 group-hover:scale-[1.015]"
               />
             </div>
-            <div className="border-t border-border/70 px-3 py-2 text-xs text-muted-foreground group-hover:text-foreground">
+            <div className="border-t border-border/70 px-4 py-2 text-xs text-muted-foreground group-hover:text-foreground sm:px-6">
               Tap to view full size
             </div>
           </a>
@@ -160,7 +160,7 @@ export default function Home() {
           </div>
 
           <div className="space-y-10">
-            <article className="overflow-hidden rounded-3xl border border-border bg-card shadow-sm">
+            <article className="-mx-4 overflow-hidden border-y border-border bg-card shadow-none md:-mx-6">
               <div className="grid">
                 <div className="flex flex-col justify-center p-6 sm:p-9 lg:p-10">
                   <p className="mb-2 font-mono text-xs font-semibold uppercase tracking-wider text-secondary">Retail &amp; Commerce</p>
