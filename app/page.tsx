@@ -5,6 +5,18 @@ import Image from "next/image";
 import { ArrowRight, CheckCircle2, MonitorSmartphone, Code2, Database, Zap, Layers, Activity, GraduationCap, ShoppingBag, Bot, Workflow } from "lucide-react";
 import { m } from "framer-motion";
 import { SolutionFinder } from "@/components/SolutionFinder";
+const DEMO_WHATSAPP = "265993732694";
+const demoRequestUrl = (product: string) => {
+  const message = [
+    "Hello Indelible Technologies,",
+    "",
+    "I am interested in " + product + " and would like to request a FREE product demonstration.",
+    "Please share the available demo options and how I can get started.",
+    "",
+    "Thank you.",
+  ].join("\\n");
+  return "https://wa.me/" + DEMO_WHATSAPP + "?text=" + encodeURIComponent(message);
+};
 
 export default function Home() {
   return (
@@ -127,9 +139,10 @@ export default function Home() {
                     {["Point of sale and receipts","Stock control and product finder","Reports and profit tracking","Online shop storefront"].map(x=><li key={x} className="flex gap-2"><CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-emerald-600"/>{x}</li>)}
                   </ul>
                   <div className="mt-7 flex flex-wrap gap-3">
-                    <a href="https://msikaflo.web.app" target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center gap-2 rounded-lg bg-primary px-5 py-3 text-sm font-semibold text-primary-foreground">Explore MsikaFlo <ArrowRight className="h-4 w-4"/></a>
-                    <Link href="/contact?subject=MsikaFlo%20guided%20demo" className="inline-flex min-h-11 items-center gap-2 rounded-lg border border-border px-5 py-3 text-sm font-semibold text-foreground hover:bg-muted">Request a Demo <ArrowRight className="h-4 w-4"/></Link>
+                    <a href="https://msikaflo.web.app" target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center gap-2 rounded-lg border border-border bg-background px-5 py-3 text-sm font-semibold text-foreground hover:bg-muted">Visit MsikaFlo <ArrowRight className="h-4 w-4"/></a>
+                    <a href={demoRequestUrl("MsikaFlo")} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center gap-2 rounded-lg bg-emerald-700 px-5 py-3 text-sm font-semibold text-white transition-colors hover:bg-emerald-800">Request a FREE Demo <ArrowRight className="h-4 w-4"/></a>
                   </div>
+                  <p className="mt-3 text-xs leading-relaxed text-muted-foreground">Your WhatsApp enquiry is prepared for you to review and send. No production login or customer data is shared.</p>
                 </div>
                 <div className="grid grid-cols-2 gap-3 bg-muted/40 p-3 sm:gap-4 sm:p-5">
                   {[
@@ -160,9 +173,10 @@ export default function Home() {
                     {["Member contributions and savings","Loan applications and approvals","Financial reports and reconciliation","Audit trails and role-based access"].map(x=><li key={x} className="flex gap-2"><CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-emerald-600"/>{x}</li>)}
                   </ul>
                   <div className="mt-7 flex flex-wrap gap-3">
-                    <a href="https://teachers-bank.vercel.app/" target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center gap-2 rounded-lg bg-primary px-5 py-3 text-sm font-semibold text-primary-foreground">Explore Teachers Bank <ArrowRight className="h-4 w-4"/></a>
-                    <Link href="/contact?subject=Teachers%20Bank%20guided%20demo" className="inline-flex min-h-11 items-center gap-2 rounded-lg border border-border px-5 py-3 text-sm font-semibold text-foreground hover:bg-muted">Request a Demo <ArrowRight className="h-4 w-4"/></Link>
+                    <a href="https://teachers-bank.vercel.app/" target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center gap-2 rounded-lg border border-border bg-background px-5 py-3 text-sm font-semibold text-foreground hover:bg-muted">Visit Teachers Bank <ArrowRight className="h-4 w-4"/></a>
+                    <a href={demoRequestUrl("Teachers Bank")} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center gap-2 rounded-lg bg-emerald-700 px-5 py-3 text-sm font-semibold text-white transition-colors hover:bg-emerald-800">Request a FREE Demo <ArrowRight className="h-4 w-4"/></a>
                   </div>
+                  <p className="mt-3 text-xs leading-relaxed text-muted-foreground">Your WhatsApp enquiry is prepared for you to review and send. Demonstrations are arranged without sharing production accounts or member records.</p>
                 </div>
               </div>
             </article>
@@ -177,9 +191,10 @@ export default function Home() {
                     {["Student and staff records","CA, exams and report cards","Fees and bursar ledger","Library and staff timebook"].map(x=><li key={x} className="flex gap-2"><CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-emerald-600"/>{x}</li>)}
                   </ul>
                   <div className="mt-7 flex flex-wrap gap-3">
-                    <a href="https://secschoolhub.web.app/" target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center gap-2 rounded-lg bg-primary px-5 py-3 text-sm font-semibold text-primary-foreground">Explore SecSchoolHub <ArrowRight className="h-4 w-4"/></a>
-                    <Link href="/contact?subject=SecSchoolHub%20guided%20demo" className="inline-flex min-h-11 items-center gap-2 rounded-lg border border-border px-5 py-3 text-sm font-semibold text-foreground hover:bg-muted">Request a School Demo <ArrowRight className="h-4 w-4"/></Link>
+                    <a href="https://secschoolhub.web.app/" target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center gap-2 rounded-lg border border-border bg-background px-5 py-3 text-sm font-semibold text-foreground hover:bg-muted">Visit SecSchoolHub <ArrowRight className="h-4 w-4"/></a>
+                    <a href={demoRequestUrl("SecSchoolHub")} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center gap-2 rounded-lg bg-emerald-700 px-5 py-3 text-sm font-semibold text-white transition-colors hover:bg-emerald-800">Request a FREE Demo <ArrowRight className="h-4 w-4"/></a>
                   </div>
+                  <p className="mt-3 text-xs leading-relaxed text-muted-foreground">Your WhatsApp enquiry is prepared for you to review and send. School demonstrations use a safe walkthrough, not real student or staff records.</p>
                 </div>
                 <div className="grid grid-cols-2 gap-3 bg-muted/40 p-3 sm:gap-4 sm:p-5">
                   <div className="relative col-span-2 aspect-[16/9] overflow-hidden rounded-xl border border-border bg-background shadow-sm"><Image src="/images/secschoolhub-dashboard.webp" alt="SecSchoolHub headteacher dashboard screenshot" fill sizes="(max-width: 1024px) 100vw, 55vw" className="object-contain object-center"/></div>
