@@ -9,6 +9,7 @@ The official company website for Indelible Technologies, a Malawi-based technolo
 
 - Company overview, engineering capabilities, and custom software services
 - Product portfolio and solution descriptions
+- Guided homepage enquiry builder for product-specific WhatsApp enquiries
 - Portfolio case studies with product-interface screenshots
 - Project pricing and quote-request information
 - Contact and newsletter interfaces
